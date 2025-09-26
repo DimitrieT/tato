@@ -1,0 +1,10 @@
+.page {
+  min-height: 100vh;
+  padding-top: 70px; /* Account for fixed header */
+}
+
+.main {
+  width: 100%;
+}
+
+/* Clean slate for tattoo website */
